@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Untitled UI starter kit for Next.js
 
 This is an official Untitled UI starter kit for Next.js. Kickstart your Untitled UI project with Next.js in seconds.
@@ -54,3 +55,7 @@ Untitled UI React open-source components are licensed under the MIT license, whi
 [Untitled UI license agreement →](https://www.untitledui.com/license)
 
 [Frequently asked questions →](https://www.untitledui.com/faqs)
+=======
+# incorpify-app
+A modern web application built with Next.js and Untitled UI components
+>>>>>>> b15415520a27ba3c174c750588a780412862332a
